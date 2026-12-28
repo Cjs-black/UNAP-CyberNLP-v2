@@ -1,0 +1,124 @@
+{
+  "proyecto": "UNAP-CyberNLP v2.0",
+  "curso": "Procesamiento de Lenguaje Natural (SIS321 — Grupo A)",
+  "entorno_gpu": "NVIDIA GeForce RTX 2060 with Max-Q Design (6.0 GB VRAM, CUDA 12.4)",
+  "fecha_ejecucion": "2026-12-22T12:26:47",
+  "modelos_gpu": [
+    {
+      "Modelo": "v2.0 CNN-BiLSTM + Atención",
+      "CV5_Prec": 0.6468,
+      "CV5_Rec": 0.5667,
+      "CV5_F1_Mean": 0.5463,
+      "CV5_F1_Std": 0.0907,
+      "Stress_F1": 0.7689,
+      "F1_EN": 0.6199,
+      "F1_ES": 0.4723,
+      "Latencia_ms_doc": 0.1886
+    },
+    {
+      "Modelo": "v2.0 DistilBERT-Multilingüe",
+      "CV5_Prec": 0.6905,
+      "CV5_Rec": 0.6583,
+      "CV5_F1_Mean": 0.6354,
+      "CV5_F1_Std": 0.0782,
+      "Stress_F1": 0.8418,
+      "F1_EN": 0.6707,
+      "F1_ES": 0.603,
+      "Latencia_ms_doc": 5.7272
+    },
+    {
+      "Modelo": "v2.0 XLM-RoBERTa Base",
+      "CV5_Prec": 0.4651,
+      "CV5_Rec": 0.5042,
+      "CV5_F1_Mean": 0.4377,
+      "CV5_F1_Std": 0.1729,
+      "Stress_F1": 0.8393,
+      "F1_EN": 0.4365,
+      "F1_ES": 0.561,
+      "Latencia_ms_doc": 10.0602
+    }
+  ],
+  "confusion_matrix_xlmr": [
+    [
+      18,
+      2,
+      4,
+      1,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      4,
+      9,
+      2,
+      0,
+      1,
+      7,
+      3,
+      4
+    ],
+    [
+      2,
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      14,
+      8,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      4,
+      0,
+      9,
+      4,
+      3,
+      3
+    ],
+    [
+      4,
+      1,
+      5,
+      4,
+      4,
+      12,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      2,
+      1,
+      1,
+      5,
+      16,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      6,
+      22
+    ]
+  ],
+  "demo_llm_rag_cuda": null
+}

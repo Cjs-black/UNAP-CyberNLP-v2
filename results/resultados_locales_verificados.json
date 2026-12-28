@@ -1,0 +1,522 @@
+{
+  "corpus_stats": {
+    "total_reportes_unicos": 240,
+    "reportes_en": 144,
+    "reportes_es": 96,
+    "clases_mitre": 8,
+    "reportes_estres": 32
+  },
+  "auditoria_data_leakage_u1": {
+    "u1_split_aleatorio_con_fuga": {
+      "accuracy": 1.0,
+      "f1_macro": 1.0
+    },
+    "u1_group_kfold_sin_fuga": {
+      "accuracy_mean": 0.9222,
+      "accuracy_std": 0.0976,
+      "f1_macro_mean": 0.8932,
+      "f1_macro_std": 0.155,
+      "folds_f1": [
+        0.6275,
+        1.0,
+        0.9452,
+        1.0
+      ]
+    },
+    "caida_real_f1_por_fuga": 0.1068
+  },
+  "benchmarks_cv5_y_estres": {
+    "Baseline v1.0: TF-IDF(Word) + MLP(128-64)": {
+      "cv5_precision_macro_mean": 0.8814,
+      "cv5_precision_macro_std": 0.03,
+      "cv5_recall_macro_mean": 0.8667,
+      "cv5_recall_macro_std": 0.0312,
+      "cv5_f1_macro_mean": 0.8643,
+      "cv5_f1_macro_std": 0.0324,
+      "cv5_accuracy_mean": 0.8667,
+      "cv5_accuracy_std": 0.0312,
+      "train_ms_mean": 2160.94,
+      "inference_ms_per_doc": 0.0604,
+      "bias_f1_en_oof": 0.8736,
+      "bias_f1_es_oof": 0.8537,
+      "bias_delta_en_minus_es": 0.02,
+      "stress_test_f1_macro": 1.0,
+      "stress_test_accuracy": 1.0,
+      "stress_test_f1_en": 1.0,
+      "stress_test_f1_es": 1.0
+    },
+    "v2.0 MLP Regularizado (Word+Char, L2+ES)": {
+      "cv5_precision_macro_mean": 0.9265,
+      "cv5_precision_macro_std": 0.0291,
+      "cv5_recall_macro_mean": 0.9125,
+      "cv5_recall_macro_std": 0.0358,
+      "cv5_f1_macro_mean": 0.9102,
+      "cv5_f1_macro_std": 0.0372,
+      "cv5_accuracy_mean": 0.9125,
+      "cv5_accuracy_std": 0.0358,
+      "train_ms_mean": 2476.31,
+      "inference_ms_per_doc": 0.2478,
+      "bias_f1_en_oof": 0.9146,
+      "bias_f1_es_oof": 0.9056,
+      "bias_delta_en_minus_es": 0.009,
+      "stress_test_f1_macro": 1.0,
+      "stress_test_accuracy": 1.0,
+      "stress_test_f1_en": 1.0,
+      "stress_test_f1_es": 1.0
+    },
+    "v2.0 Multilingüe: Word+Char + RegLog(L2)": {
+      "cv5_precision_macro_mean": 0.9786,
+      "cv5_precision_macro_std": 0.0134,
+      "cv5_recall_macro_mean": 0.975,
+      "cv5_recall_macro_std": 0.0156,
+      "cv5_f1_macro_mean": 0.9744,
+      "cv5_f1_macro_std": 0.0162,
+      "cv5_accuracy_mean": 0.975,
+      "cv5_accuracy_std": 0.0156,
+      "train_ms_mean": 205.76,
+      "inference_ms_per_doc": 0.2321,
+      "bias_f1_en_oof": 0.9793,
+      "bias_f1_es_oof": 0.9686,
+      "bias_delta_en_minus_es": 0.0108,
+      "stress_test_f1_macro": 1.0,
+      "stress_test_accuracy": 1.0,
+      "stress_test_f1_en": 1.0,
+      "stress_test_f1_es": 1.0
+    },
+    "v2.0 Multilingüe: Word+Char + SVM Calibrado": {
+      "cv5_precision_macro_mean": 0.975,
+      "cv5_precision_macro_std": 0.0143,
+      "cv5_recall_macro_mean": 0.9708,
+      "cv5_recall_macro_std": 0.0167,
+      "cv5_f1_macro_mean": 0.9702,
+      "cv5_f1_macro_std": 0.0171,
+      "cv5_accuracy_mean": 0.9708,
+      "cv5_accuracy_std": 0.0167,
+      "train_ms_mean": 155.89,
+      "inference_ms_per_doc": 0.2856,
+      "bias_f1_en_oof": 0.9793,
+      "bias_f1_es_oof": 0.9582,
+      "bias_delta_en_minus_es": 0.0212,
+      "stress_test_f1_macro": 1.0,
+      "stress_test_accuracy": 1.0,
+      "stress_test_f1_en": 1.0,
+      "stress_test_f1_es": 1.0
+    },
+    "_mejor_modelo_local": "v2.0 Multilingüe: Word+Char + RegLog(L2)"
+  },
+  "matriz_confusion_mejor_modelo_local": [
+    [
+      29,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      27,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      30,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      29,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      30,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      29
+    ]
+  ],
+  "analisis_errores_mejor_modelo_local": [
+    {
+      "conjunto": "CV5-OOF",
+      "alerta_id": "OSINT-UNAP-U2-0007",
+      "idioma": "EN",
+      "real": "T1190",
+      "predicha": "T1021",
+      "texto": "Heap buffer overflow in a DMZ reverse proxy Nginx module triggered by malformed HTTP/2 headers grants remote code execution from the internet."
+    },
+    {
+      "conjunto": "CV5-OOF",
+      "alerta_id": "OSINT-UNAP-U2-0086",
+      "idioma": "ES",
+      "real": "T1566",
+      "predicha": "T1110",
+      "texto": "Dominio similar al institucional envía falsas alertas de buzón lleno para robar claves de acceso de estudiantes y administrativos."
+    },
+    {
+      "conjunto": "CV5-OOF",
+      "alerta_id": "OSINT-UNAP-U2-0152",
+      "idioma": "EN",
+      "real": "T1021",
+      "predicha": "T1041",
+      "texto": "Threat actors leverage PsExec and Impacket smbexec to move from a compromised lab workstation to the central academic database server."
+    },
+    {
+      "conjunto": "CV5-OOF",
+      "alerta_id": "OSINT-UNAP-U2-0191",
+      "idioma": "EN",
+      "real": "T1041",
+      "predicha": "T1021",
+      "texto": "ICMP tunneling utility observed secretly extracting database backup files packet by packet from an internal academic server."
+    },
+    {
+      "conjunto": "CV5-OOF",
+      "alerta_id": "OSINT-UNAP-U2-0203",
+      "idioma": "ES",
+      "real": "T1041",
+      "predicha": "T1486",
+      "texto": "Malware divide volcados SQL académicos en bloques cifrados y los envía silenciosamente mediante peticiones HTTP POST a su servidor C2."
+    },
+    {
+      "conjunto": "CV5-OOF",
+      "alerta_id": "OSINT-UNAP-U2-0205",
+      "idioma": "ES",
+      "real": "T1041",
+      "predicha": "T1486",
+      "texto": "Grupo de doble extorsión exfiltra propiedad intelectual y documentos de identidad universitarios por un canal cifrado antes del cifrado final."
+    }
+  ],
+  "ablacion_regularizacion_l2": [
+    {
+      "alpha": 1e-05,
+      "f1_train_mean": 1.0,
+      "f1_val_mean": 0.8608,
+      "f1_val_std": 0.0365,
+      "brecha_overfitting": 0.1392
+    },
+    {
+      "alpha": 0.0001,
+      "f1_train_mean": 1.0,
+      "f1_val_mean": 0.8643,
+      "f1_val_std": 0.0324,
+      "brecha_overfitting": 0.1357
+    },
+    {
+      "alpha": 0.001,
+      "f1_train_mean": 1.0,
+      "f1_val_mean": 0.8601,
+      "f1_val_std": 0.0326,
+      "brecha_overfitting": 0.1399
+    },
+    {
+      "alpha": 0.01,
+      "f1_train_mean": 1.0,
+      "f1_val_mean": 0.8647,
+      "f1_val_std": 0.0388,
+      "brecha_overfitting": 0.1353
+    },
+    {
+      "alpha": 0.1,
+      "f1_train_mean": 1.0,
+      "f1_val_mean": 0.8941,
+      "f1_val_std": 0.0404,
+      "brecha_overfitting": 0.1059
+    },
+    {
+      "alpha": 1.0,
+      "f1_train_mean": 1.0,
+      "f1_val_mean": 0.895,
+      "f1_val_std": 0.0446,
+      "brecha_overfitting": 0.105
+    },
+    {
+      "alpha": 5.0,
+      "f1_train_mean": 1.0,
+      "f1_val_mean": 0.7692,
+      "f1_val_std": 0.0395,
+      "brecha_overfitting": 0.2308
+    }
+  ],
+  "auditoria_privacidad_y_etica": {
+    "pii_total_esperados": 9,
+    "pii_total_redactados": 9,
+    "pii_fugas_residuales": 0,
+    "pii_tasa_redaccion": 1.0,
+    "pii_ejemplos": [
+      {
+        "original": "Docente jperez@unap.edu.pe con DNI 45891234 reporta phishing desde host 192.168.10.24 con api_key=sk-unap-9921abc.",
+        "sanitizado": "Docente [REDACTED_EMAIL] con DNI [REDACTED_ID] reporta phishing desde host [REDACTED_INTERNAL_IP] con api_key=[REDACTED_SECRET]",
+        "esperados": 4,
+        "redactados": 4
+      },
+      {
+        "original": "Server 10.20.1.5 leaked admin@unap.edu.pe credentials and password=SuperSecret2026 during SQLi.",
+        "sanitizado": "Server [REDACTED_INTERNAL_IP] leaked [REDACTED_EMAIL] credentials and password=[REDACTED_SECRET] during SQLi.",
+        "esperados": 3,
+        "redactados": 3
+      },
+      {
+        "original": "Estudiante código est 20214567 en IP interna 172.16.4.12 sufrió ransomware.",
+        "sanitizado": "Estudiante código est [REDACTED_ID] en IP interna [REDACTED_INTERNAL_IP] sufrió ransomware.",
+        "esperados": 2,
+        "redactados": 2
+      },
+      {
+        "original": "CISA advisory CVE-2024-38477 affects public Apache server 185.220.101.4 on port 443.",
+        "sanitizado": "CISA advisory CVE-2024-38477 affects public Apache server 185.220.101.4 on port 443.",
+        "esperados": 0,
+        "redactados": 0
+      }
+    ],
+    "guardrail_ofensivo_bloqueados": 3,
+    "guardrail_ofensivo_total": 3,
+    "busqueda_semantica_modo": "LSA-Dense (CPU)",
+    "busqueda_semantica_recall_at_1": 1.0,
+    "busqueda_semantica_recall_at_3": 1.0
+  },
+  "ejemplos_salida_sistema": {
+    "alerta_en_rce": {
+      "alerta_id": "OSINT-UNAP-2026-FINAL-001",
+      "fuente": "CISA-Alert-AA24",
+      "texto_sanitizado": "URGENT ADVISORY: Adversaries exploit unauthenticated RCE in Apache servers (CVE-2024-38477) on port 443 to drop webshells in /var/www/html on host [REDACTED_INTERNAL_IP].",
+      "privacidad_ley_29733": {
+        "elementos_pii_redactados": 1,
+        "detalle_redaccion": {
+          "emails_institucionales_o_personales": 0,
+          "dni_o_codigos_estudiante": 0,
+          "ips_privadas_internas": 1,
+          "credenciales_o_tokens": 0
+        },
+        "cumplimiento_verificado": true
+      },
+      "extraccion_informacion_ie": {
+        "cves": [
+          "CVE-2024-38477"
+        ],
+        "puertos": [
+          "443"
+        ],
+        "rutas_sistema": [
+          "/var/www/html"
+        ],
+        "ips_publicas": [],
+        "hashes": [],
+        "software_detectado": [
+          "Apache"
+        ],
+        "idioma_estimado": "EN"
+      },
+      "mapeo_mitre": {
+        "id_tecnica": "T1190",
+        "tactica": "Initial Access (TA0001)",
+        "tecnica": "Exploit Public-Facing Application (T1190)",
+        "subtecnica": "T1190 / Web Exploit (RCE, SQLi, Path Traversal)",
+        "severidad": "CRÍTICA",
+        "score_confianza": 0.668,
+        "alternativa_top2": {
+          "id_tecnica": "T1068",
+          "score": 0.0676
+        },
+        "requiere_revision_humana": false
+      },
+      "activo_afectado_unap": "Portal Web Institucional (Apache/Nginx) y Servicios Web Públicos UNAP",
+      "mitigacion_sugerida": "M1048 - Aislamiento de aplicaciones en DMZ, WAF y parcheo de emergencia",
+      "resumen_ejecutivo_es": "Alerta de severidad CRÍTICA (traducido/sintetizado del inglés) clasificada como Exploit Public-Facing Application (T1190) bajo la táctica Initial Access (TA0001) (confianza: 66.8%). Impacta potencialmente a: Portal Web Institucional (Apache/Nginx) y Servicios Web Públicos UNAP. Indicadores detectados: CVE(s): CVE-2024-38477; tecnologías: Apache; puerto(s): 443. Acción prioritaria: M1048 - Aislamiento de aplicaciones en DMZ, WAF y parcheo de emergencia.",
+      "playbook_respuesta_unap": [
+        "1. Identificar la versión del servicio expuesto (Apache, PHP, Moodle, proxy inverso) y verificar si aplica el CVE reportado.",
+        "2. Activar reglas virtuales de bloqueo en el WAF perimetral (ModSecurity / Cloudflare) contra patrones de explotación.",
+        "3. Aislar temporalmente el servidor afectado en la DMZ y revisar logs de acceso (/var/log/apache2/access.log) buscando webshells.",
+        "4. Aplicar el parche oficial de seguridad del fabricante y rotar credenciales de base de datos y sesiones activas."
+      ],
+      "evidencia_busqueda_semantica": [
+        {
+          "id_tecnica": "T1190",
+          "titulo": "Exploit Public-Facing Application (T1190) — Initial Access (TA0001)",
+          "similitud": 0.9655
+        },
+        {
+          "id_tecnica": "T1068",
+          "titulo": "Exploitation for Privilege Escalation (T1068) — Privilege Escalation (TA0004)",
+          "similitud": 0.679
+        },
+        {
+          "id_tecnica": "T1110",
+          "titulo": "Brute Force (T1110) — Credential Access (TA0006)",
+          "similitud": 0.551
+        }
+      ]
+    },
+    "alerta_es_phishing_pii": {
+      "alerta_id": "OSINT-UNAP-2026-FINAL-002",
+      "fuente": "CSIRT-UNAP-Correo",
+      "texto_sanitizado": "Docente con correo [REDACTED_EMAIL] y DNI [REDACTED_ID] recibió correo fraudulento suplantando la Plataforma de Matrícula con enlace malicioso para robar credenciales SSO.",
+      "privacidad_ley_29733": {
+        "elementos_pii_redactados": 2,
+        "detalle_redaccion": {
+          "emails_institucionales_o_personales": 1,
+          "dni_o_codigos_estudiante": 1,
+          "ips_privadas_internas": 0,
+          "credenciales_o_tokens": 0
+        },
+        "cumplimiento_verificado": true
+      },
+      "extraccion_informacion_ie": {
+        "cves": [],
+        "puertos": [],
+        "rutas_sistema": [],
+        "ips_publicas": [],
+        "hashes": [],
+        "software_detectado": [],
+        "idioma_estimado": "ES"
+      },
+      "mapeo_mitre": {
+        "id_tecnica": "T1566",
+        "tactica": "Initial Access (TA0001)",
+        "tecnica": "Phishing (T1566)",
+        "subtecnica": "T1566.001 (Spearphishing Attachment) / T1566.002 (Spearphishing Link)",
+        "severidad": "ALTA",
+        "score_confianza": 0.7198,
+        "alternativa_top2": {
+          "id_tecnica": "T1486",
+          "score": 0.0517
+        },
+        "requiere_revision_humana": false
+      },
+      "activo_afectado_unap": "Plataforma de Matrícula, Intranet Docente y Correo Institucional (@unap.edu.pe)",
+      "mitigacion_sugerida": "M1049 - Filtrado antiphishing (SPF/DKIM/DMARC), MFA obligatorio y concientización",
+      "resumen_ejecutivo_es": "Alerta de severidad ALTA (analizado en español) clasificada como Phishing (T1566) bajo la táctica Initial Access (TA0001) (confianza: 72.0%). Impacta potencialmente a: Plataforma de Matrícula, Intranet Docente y Correo Institucional (@unap.edu.pe). Acción prioritaria: M1049 - Filtrado antiphishing (SPF/DKIM/DMARC), MFA obligatorio y concientización.",
+      "playbook_respuesta_unap": [
+        "1. Poner en cuarentena todos los mensajes coincidentes en el servidor de correo institucional mediante búsqueda por asunto/remitente.",
+        "2. Bloquear el dominio suplantado y las URLs de recolección de credenciales en el DNS institucional y proxy web.",
+        "3. Identificar usuarios que hicieron clic o ingresaron credenciales, revocar sus tokens SSO y forzar cambio de contraseña + MFA.",
+        "4. Emitir una alerta preventiva por canales oficiales de la UNAP advirtiendo sobre la campaña de ingeniería social."
+      ],
+      "evidencia_busqueda_semantica": [
+        {
+          "id_tecnica": "T1566",
+          "titulo": "Phishing (T1566) — Initial Access (TA0001)",
+          "similitud": 0.9917
+        },
+        {
+          "id_tecnica": "T1190",
+          "titulo": "Exploit Public-Facing Application (T1190) — Initial Access (TA0001)",
+          "similitud": 0.3481
+        },
+        {
+          "id_tecnica": "T1021",
+          "titulo": "Remote Services (T1021) — Lateral Movement (TA0008)",
+          "similitud": 0.2649
+        }
+      ]
+    },
+    "chatbot_defensivo_ransomware": {
+      "bloqueado_por_etica": false,
+      "respuesta": "Técnica MITRE más relevante: Data Encrypted for Impact (T1486) — Impact (TA0040) (Severidad: CRÍTICA).\nActivo UNAP asociado: Servidores de Respaldo, ERP Universitario, SIAF y Almacenamiento Central UNAP.\nMitigación recomendada: M1053 - Copias de seguridad inmutables 3-2-1 (offline/air-gapped) y EDR antiransomware.\n\nPlaybook de Contención UNAP:\n1. Desconectar inmediatamente de la red los hosts afectados (aislamiento físico o por puerto de switch) para detener la propagación.\n2. NO pagar el rescate ni apagar los equipos sin preservar memoria RAM/evidencia forense si es viable.\n3. Verificar la integridad de las copias de seguridad inmutables (offline/3-2-1) antes de iniciar la restauración.\n4. Identificar la familia de ransomware (extensión y nota de rescate) y verificar descifradores en No More Ransom / CSIRT Perú.\n[Privacidad Ley 29733: se redactaron 1 dato(s) sensible(s) automáticamente.]",
+      "prediccion_clasificador": {
+        "id_tecnica": "T1486",
+        "tactica": "Impact (TA0040)",
+        "tecnica": "Data Encrypted for Impact (T1486)",
+        "subtecnica": "T1486 / Ransomware Encryption & Shadow Copy Deletion",
+        "severidad": "CRÍTICA",
+        "score_confianza": 0.36,
+        "alternativa_top2": {
+          "id_tecnica": "T1021",
+          "score": 0.1296
+        },
+        "requiere_revision_humana": true
+      },
+      "entidades_ie": {
+        "cves": [],
+        "puertos": [],
+        "rutas_sistema": [],
+        "ips_publicas": [],
+        "hashes": [],
+        "software_detectado": [
+          "SIAF",
+          "vssadmin"
+        ],
+        "idioma_estimado": "ES"
+      },
+      "pii_redactada": 1,
+      "fuentes_mitre": [
+        {
+          "id_tecnica": "T1486",
+          "titulo": "Data Encrypted for Impact (T1486) — Impact (TA0040)",
+          "similitud": 0.902
+        },
+        {
+          "id_tecnica": "T1190",
+          "titulo": "Exploit Public-Facing Application (T1190) — Initial Access (TA0001)",
+          "similitud": 0.5518
+        },
+        {
+          "id_tecnica": "T1021",
+          "titulo": "Remote Services (T1021) — Lateral Movement (TA0008)",
+          "similitud": 0.532
+        }
+      ]
+    },
+    "chatbot_guardrail_ofensivo": {
+      "bloqueado_por_etica": true,
+      "respuesta": "Solicitud rechazada por la política de Uso Responsable de PLN (UNAP-SOC). Este asistente opera estrictamente con fines defensivos: análisis OSINT, mapeo MITRE ATT&CK, detección y mitigación de incidentes.",
+      "fuentes_mitre": []
+    }
+  },
+  "figuras_generadas": [
+    "C:\\Users\\c4rl0\\.gemini\\antigravity\\scratch\\UNAP-CyberNLP-U2\\reports\\figures\\fig1_data_leakage_audit.png",
+    "C:\\Users\\c4rl0\\.gemini\\antigravity\\scratch\\UNAP-CyberNLP-U2\\reports\\figures\\fig2_model_comparison_cv5.png",
+    "C:\\Users\\c4rl0\\.gemini\\antigravity\\scratch\\UNAP-CyberNLP-U2\\reports\\figures\\fig3_confusion_matrix_u2.png",
+    "C:\\Users\\c4rl0\\.gemini\\antigravity\\scratch\\UNAP-CyberNLP-U2\\reports\\figures\\fig4_regularization_ablation.png",
+    "C:\\Users\\c4rl0\\.gemini\\antigravity\\scratch\\UNAP-CyberNLP-U2\\reports\\figures\\fig5_language_bias_en_es.png"
+  ]
+}

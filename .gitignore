@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+.venv-cuda/
+venv/
+env/
+
+# Python & Matplotlib caches
+__pycache__/
+*.py[cod]
+*$py.class
+.mplcache/
+.pytest_cache/
+
+# Heavy trained weights (>100 MB)
+models/xlmr_unap_mitre/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.onnx
+
+# Temporary builds & archives
+dist/
+build/
+*.zip
+*.html
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

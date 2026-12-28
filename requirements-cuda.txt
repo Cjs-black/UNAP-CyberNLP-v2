@@ -1,0 +1,12 @@
+# Dependencias para ejecución acelerada por GPU NVIDIA (CUDA)
+# Instalar PyTorch CUDA desde el índice oficial:
+#   uv pip install --python .venv-cuda\Scripts\python.exe torch torchvision --index-url https://download.pytorch.org/whl/cu124
+transformers>=4.44.0
+accelerate>=0.34.0
+sentence-transformers>=3.0.0
+scikit-learn>=1.5.0
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.9.0
+python-pptx>=1.0.0
+pillow>=10.0.0
